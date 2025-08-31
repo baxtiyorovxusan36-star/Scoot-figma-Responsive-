@@ -1,0 +1,1445 @@
+@import url("https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@100..900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+html {
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+  font-family: "Space mono",sans-serif;
+}
+
+.container {
+  max-width: 1440px;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+.visually-hidden {
+  clip: rect(0 0 0 0);
+  -webkit-clip-path: inset(50%);
+          clip-path: inset(50%);
+  height: 1px;
+  overflow: hidden;
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+}
+
+/*! normalize.css v8.0.1 | MIT License | github.com/necolas/normalize.css */
+/* Document
+   ========================================================================== */
+/**
+ * 1. Correct the line height in all browsers.
+ * 2. Prevent adjustments of font size after orientation changes in iOS.
+ */
+html {
+  line-height: 1.15;
+  /* 1 */
+  -webkit-text-size-adjust: 100%;
+  /* 2 */
+}
+
+/* Sections
+     ========================================================================== */
+/**
+   * Remove the margin in all browsers.
+   */
+body {
+  margin: 0;
+}
+
+/**
+   * Render the `main` element consistently in IE.
+   */
+main {
+  display: block;
+}
+
+/**
+   * Correct the font size and margin on `h1` elements within `section` and
+   * `article` contexts in Chrome, Firefox, and Safari.
+   */
+h1 {
+  font-size: 2em;
+  margin: 0.67em 0;
+}
+
+/* Grouping content
+     ========================================================================== */
+/**
+   * 1. Add the correct box sizing in Firefox.
+   * 2. Show the overflow in Edge and IE.
+   */
+hr {
+  -webkit-box-sizing: content-box;
+          box-sizing: content-box;
+  /* 1 */
+  height: 0;
+  /* 1 */
+  overflow: visible;
+  /* 2 */
+}
+
+/**
+   * 1. Correct the inheritance and scaling of font size in all browsers.
+   * 2. Correct the odd `em` font sizing in all browsers.
+   */
+pre {
+  font-family: monospace, monospace;
+  /* 1 */
+  font-size: 1em;
+  /* 2 */
+}
+
+/* Text-level semantics
+     ========================================================================== */
+/**
+   * Remove the gray background on active links in IE 10.
+   */
+a {
+  background-color: transparent;
+}
+
+/**
+   * 1. Remove the bottom border in Chrome 57-
+   * 2. Add the correct text decoration in Chrome, Edge, IE, Opera, and Safari.
+   */
+abbr[title] {
+  border-bottom: none;
+  /* 1 */
+  text-decoration: underline;
+  /* 2 */
+  -webkit-text-decoration: underline dotted;
+          text-decoration: underline dotted;
+  /* 2 */
+}
+
+/**
+   * Add the correct font weight in Chrome, Edge, and Safari.
+   */
+b,
+strong {
+  font-weight: bolder;
+}
+
+/**
+   * 1. Correct the inheritance and scaling of font size in all browsers.
+   * 2. Correct the odd `em` font sizing in all browsers.
+   */
+code,
+kbd,
+samp {
+  font-family: monospace, monospace;
+  /* 1 */
+  font-size: 1em;
+  /* 2 */
+}
+
+/**
+   * Add the correct font size in all browsers.
+   */
+small {
+  font-size: 80%;
+}
+
+/**
+   * Prevent `sub` and `sup` elements from affecting the line height in
+   * all browsers.
+   */
+sub,
+sup {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+
+sub {
+  bottom: -0.25em;
+}
+
+sup {
+  top: -0.5em;
+}
+
+/* Embedded content
+     ========================================================================== */
+/**
+   * Remove the border on images inside links in IE 10.
+   */
+img {
+  border-style: none;
+}
+
+/* Forms
+     ========================================================================== */
+/**
+   * 1. Change the font styles in all browsers.
+   * 2. Remove the margin in Firefox and Safari.
+   */
+button,
+input,
+optgroup,
+select,
+textarea {
+  font-family: inherit;
+  /* 1 */
+  font-size: 100%;
+  /* 1 */
+  line-height: 1.15;
+  /* 1 */
+  margin: 0;
+  /* 2 */
+}
+
+/**
+   * Show the overflow in IE.
+   * 1. Show the overflow in Edge.
+   */
+button,
+input {
+  /* 1 */
+  overflow: visible;
+}
+
+/**
+   * Remove the inheritance of text transform in Edge, Firefox, and IE.
+   * 1. Remove the inheritance of text transform in Firefox.
+   */
+button,
+select {
+  /* 1 */
+  text-transform: none;
+}
+
+/**
+   * Correct the inability to style clickable types in iOS and Safari.
+   */
+/**
+   * Remove the inner border and padding in Firefox.
+   */
+button::-moz-focus-inner,
+[type="button"]::-moz-focus-inner,
+[type="reset"]::-moz-focus-inner,
+[type="submit"]::-moz-focus-inner {
+  border-style: none;
+  padding: 0;
+}
+
+/**
+   * Restore the focus styles unset by the previous rule.
+   */
+button:-moz-focusring,
+[type="button"]:-moz-focusring,
+[type="reset"]:-moz-focusring,
+[type="submit"]:-moz-focusring {
+  outline: 1px dotted ButtonText;
+}
+
+/**
+   * Correct the padding in Firefox.
+   */
+fieldset {
+  padding: 0.35em 0.75em 0.625em;
+}
+
+/**
+   * 1. Correct the text wrapping in Edge and IE.
+   * 2. Correct the color inheritance from `fieldset` elements in IE.
+   * 3. Remove the padding so developers are not caught out when they zero out
+   *    `fieldset` elements in all browsers.
+   */
+legend {
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+  /* 1 */
+  color: inherit;
+  /* 2 */
+  display: table;
+  /* 1 */
+  max-width: 100%;
+  /* 1 */
+  padding: 0;
+  /* 3 */
+  white-space: normal;
+  /* 1 */
+}
+
+/**
+   * Add the correct vertical alignment in Chrome, Firefox, and Opera.
+   */
+progress {
+  vertical-align: baseline;
+}
+
+/**
+   * Remove the default vertical scrollbar in IE 10+.
+   */
+textarea {
+  overflow: auto;
+}
+
+/**
+   * 1. Add the correct box sizing in IE 10.
+   * 2. Remove the padding in IE 10.
+   */
+[type="checkbox"],
+[type="radio"] {
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+  /* 1 */
+  padding: 0;
+  /* 2 */
+}
+
+/**
+   * Correct the cursor style of increment and decrement buttons in Chrome.
+   */
+[type="number"]::-webkit-inner-spin-button,
+[type="number"]::-webkit-outer-spin-button {
+  height: auto;
+}
+
+/**
+   * 1. Correct the odd appearance in Chrome and Safari.
+   * 2. Correct the outline style in Safari.
+   */
+/**
+   * Remove the inner padding in Chrome and Safari on macOS.
+   */
+[type="search"]::-webkit-search-decoration {
+  -webkit-appearance: none;
+}
+
+/**
+   * 1. Correct the inability to style clickable types in iOS and Safari.
+   * 2. Change font properties to `inherit` in Safari.
+   */
+::-webkit-file-upload-button {
+  -webkit-appearance: button;
+  /* 1 */
+  font: inherit;
+  /* 2 */
+}
+
+/* Interactive
+     ========================================================================== */
+/*
+   * Add the correct display in Edge, IE 10+, and Firefox.
+   */
+details {
+  display: block;
+}
+
+/*
+   * Add the correct display in all browsers.
+   */
+summary {
+  display: list-item;
+}
+
+/* Misc
+     ========================================================================== */
+/**
+   * Add the correct display in IE 10+.
+   */
+template {
+  display: none;
+}
+
+/**
+   * Add the correct display in IE 10.
+   */
+[hidden] {
+  display: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+ul, ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+html {
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+  font-family: "Space mono",sans-serif;
+}
+
+.container {
+  max-width: 1440px;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+.visually-hidden {
+  clip: rect(0 0 0 0);
+  -webkit-clip-path: inset(50%);
+          clip-path: inset(50%);
+  height: 1px;
+  overflow: hidden;
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+}
+
+.header {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  padding-top: 22px;
+  padding-bottom: 22px;
+  padding-right: clamp(20px, 12vw, 165px);
+  padding-left: clamp(20px, 12vw, 169px);
+}
+
+.header__box {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  gap: 58px;
+}
+
+.header__xmenu {
+  display: none;
+}
+
+.header__item {
+  list-style: none;
+}
+
+.header__lists {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: clamp(12px, 4vw, 32px);
+}
+
+.header__link {
+  text-decoration: none;
+  font-family: "Space Mono";
+  color: #939caa;
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.header__link:hover {
+  color: #fcb72b;
+}
+
+.header__links {
+  padding: 14px 39px;
+  border: 1px solid #fcb72b;
+  color: white;
+  text-decoration: none;
+  background-color: #fcb72b;
+  font-size: 15px;
+  font-family: "Space mono";
+  -webkit-box-shadow: 1px 1px 3px #a36e047a;
+          box-shadow: 1px 1px 3px #a36e047a;
+}
+
+.header__links:hover {
+  -webkit-transform: scale(1.03);
+          transform: scale(1.03);
+  -webkit-transition: all 0.3s ease-in-out;
+  transition: all 0.3s ease-in-out;
+  background-color: #ffffff;
+  color: #fcb72b;
+}
+
+.header__burger {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .header {
+    padding: 25px clamp(16px, 6vw, 30px);
+  }
+}
+
+@media (max-width: 576px) {
+  .header {
+    padding: 22px 20px;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+            justify-content: space-between;
+  }
+  .header__scootimg {
+    width: 75px;
+    height: 20px;
+  }
+  .header__box {
+    max-width: 100%;
+    width: 100%;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+            justify-content: space-between;
+  }
+  .header__burger {
+    display: block;
+  }
+  .header__item {
+    display: none;
+  }
+  .header__links {
+    display: none;
+  }
+}
+
+.hero {
+  background-image: url(../../images/hero.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  max-width: 1440px;
+  width: 100%;
+  height: 650px;
+  margin: 0 auto;
+}
+
+.hero__title {
+  font-family: "Space Mono";
+  font-weight: 700;
+  font-size: 56px;
+  line-height: 56px;
+  color: white;
+  letter-spacing: -2.5px;
+  padding-top: 153px;
+  padding-left: 165px;
+  width: 500px;
+}
+
+.hero__text {
+  max-width: 405px;
+  font-family: "Lexend Deca";
+  font-weight: 400;
+  font-size: 15px;
+  color: white;
+  padding-left: 53px;
+  line-height: 25px;
+  width: 100%;
+}
+
+.hero__link {
+  padding: 14px 39px;
+  border: 1px solid #fcb72b;
+  color: white;
+  text-decoration: none;
+  background-color: #fcb72b;
+  font-size: 15px;
+  font-family: "Space mono";
+  -webkit-box-shadow: 1px 1px 3px #a36e047a;
+          box-shadow: 1px 1px 3px #a36e047a;
+  display: inline-block;
+  margin-left: 255px;
+}
+
+.hero__link:hover {
+  -webkit-transform: scale(1.03);
+          transform: scale(1.03);
+  -webkit-transition: all 0.3s ease-in-out;
+  transition: all 0.3s ease-in-out;
+  background-color: #ffffff00;
+  color: #fcb72b;
+}
+
+.hero__box {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+}
+
+.hero__center {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+}
+
+.hero__right {
+  padding-top: 57px;
+}
+
+.hero__pict {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    background-image: url(../../images/herotablet.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-align: center;
+    width: 768px;
+    height: 650px;
+  }
+  .hero__title {
+    font-family: "Space Mono";
+    font-weight: 700;
+    font-size: 56px;
+    line-height: 56px;
+    padding-left: 0px;
+    letter-spacing: -2.5px;
+    width: 573px;
+    margin: 0 auto;
+    padding-top: 137px;
+  }
+  .hero__text {
+    max-width: 573px;
+    width: 100%;
+    margin: 0 auto;
+    text-align: center;
+    padding-left: 0px;
+    margin-top: 20px;
+    margin-bottom: 40px;
+  }
+  .hero__img {
+    display: none;
+  }
+  .hero__center {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+  }
+  .hero__link {
+    margin-left: 0px;
+  }
+  .hero__pic {
+    margin-left: -600px;
+    margin-top: -20px;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero {
+    background-image: url(../../images/heromobile.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-align: center;
+    width: 375px;
+    width: 100%;
+    height: 650px;
+  }
+  .hero__title {
+    font-family: "Space Mono";
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 40px;
+    letter-spacing: -1.79px;
+    text-align: center;
+    width: 311px;
+    padding-top: 113px;
+  }
+  .hero__text {
+    font-family: "Lexend Deca";
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 25px;
+    letter-spacing: 0px;
+    text-align: center;
+    max-width: 311px;
+  }
+  .hero__pic {
+    margin-left: -525px;
+    margin-top: -40px;
+  }
+}
+
+.section {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 30px;
+  padding-left: 160px;
+  padding-top: 160px;
+}
+
+.section__hr {
+  width: 971px;
+  height: 12px;
+  margin-left: 0px;
+  background-color: #e5ecf4;
+  border: none;
+  position: absolute;
+  margin-left: -160px;
+}
+
+.section__top {
+  margin-top: -40px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  gap: 284px;
+  padding-left: 165px;
+}
+
+.section__app {
+  margin-top: -30px;
+  position: relative;
+}
+
+.section__subtitle {
+  font-family: "Space Mono";
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 28px;
+  letter-spacing: -1.07px;
+  color: #495567;
+}
+
+.section__text {
+  font-family: "Lexend Deca";
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 25px;
+  letter-spacing: 0px;
+  color: #939caa;
+  width: 350px;
+  max-width: 350px;
+  padding-top: 10px;
+}
+
+@media (max-width: 768px) {
+  .section {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    position: relative;
+    padding-left: 77px;
+    padding-top: 122px;
+  }
+  .section__app {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    gap: 89px;
+  }
+  .section__subtitle {
+    margin: 0px;
+  }
+  .section__hr {
+    height: 512px;
+    width: 12px;
+    margin-left: 43px;
+    top: -8px;
+  }
+  .section__text {
+    max-width: 398px;
+    margin-bottom: 40px;
+  }
+}
+
+@media (max-width: 576px) {
+  .section {
+    text-align: center;
+    padding: 118px 0 120px;
+  }
+  .section__hr {
+    display: none;
+  }
+  .section__app {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    margin: 0 auto;
+    gap: 24px;
+  }
+  .section__text {
+    max-width: 311px;
+  }
+  .section__subtitle {
+    font-size: 20px;
+  }
+}
+
+.easy {
+  padding-top: 200px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 220px;
+  padding-left: 165px;
+}
+
+.easy__title {
+  font-family: "Space Mono";
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 48px;
+  letter-spacing: -2.14px;
+  width: 445px;
+  color: #495567;
+}
+
+.easy__text {
+  max-width: 445px;
+  font-family: "Lexend Deca";
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 25px;
+  letter-spacing: 0px;
+  color: #939caa;
+  margin-bottom: 40px;
+}
+
+.easy__link {
+  padding: 14px 39px;
+  border: 1px solid #fcb72b;
+  color: white;
+  text-decoration: none;
+  background-color: #fcb72b;
+  font-size: 15px;
+  font-family: "Space mono";
+  -webkit-box-shadow: 1px 1px 3px #a36e047a;
+          box-shadow: 1px 1px 3px #a36e047a;
+  display: inline-block;
+}
+
+.easy__link:hover {
+  -webkit-transform: scale(1.03);
+          transform: scale(1.03);
+  -webkit-transition: all 0.3s ease-in-out;
+  transition: all 0.3s ease-in-out;
+  background-color: #ffffff00;
+  color: #fcb72b;
+}
+
+.easy__right {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  position: relative;
+  gap: 30px;
+}
+
+.easy__pic {
+  position: absolute;
+  bottom: 0;
+  left: -130px;
+}
+
+.easy__shar {
+  max-width: 445px;
+  width: 445px;
+  height: 445px;
+  background-color: #e5ecf4;
+  border-radius: 100%;
+  margin-right: -480px;
+  margin-left: 54px;
+}
+
+@media (max-width: 768px) {
+  .easy {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: reverse;
+        -ms-flex-direction: column-reverse;
+            flex-direction: column-reverse;
+    gap: 0px;
+    padding-left: 0px;
+  }
+  .easy__title {
+    text-align: center;
+    padding-left: 155px;
+  }
+  .easy__right {
+    margin-left: 165px;
+  }
+  .easy__link {
+    margin-left: 294px;
+  }
+  .easy__text {
+    max-width: 573px;
+    text-align: center;
+    padding-left: 97px;
+  }
+}
+
+@media (max-width: 576px) {
+  .easy {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: reverse;
+        -ms-flex-direction: column-reverse;
+            flex-direction: column-reverse;
+    padding-left: 0px;
+    text-align: center;
+    margin: 0 auto;
+    padding-top: 0;
+  }
+  .easy__title {
+    width: 311px;
+    font-size: 32px;
+    text-align: center;
+    padding-left: 0;
+    margin: 0 auto;
+    padding-top: 56px;
+  }
+  .easy__text {
+    max-width: 311px;
+    text-align: center;
+    margin: 0 auto;
+    padding-left: 0;
+    padding-top: 32px;
+    padding-bottom: 32px;
+  }
+  .easy__shar {
+    display: none;
+  }
+  .easy__img {
+    width: 311px;
+    height: 311px;
+  }
+  .easy__right {
+    margin: 0 auto;
+  }
+  .easy__pic {
+    position: absolute;
+    bottom: 0;
+    left: -10px;
+  }
+  .easy__link {
+    margin: 0 auto;
+  }
+}
+
+.near {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  padding-top: 160px;
+  gap: 220px;
+}
+
+.near__left {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  position: relative;
+  gap: 64px;
+}
+
+.near__pic {
+  position: absolute;
+  left: -200px;
+}
+
+.near__bit {
+  max-width: 445px;
+  width: 445px;
+  height: 445px;
+  background-color: #e5ecf4;
+  border-radius: 100%;
+  margin-left: -354px;
+}
+
+.near__title {
+  font-family: "Space Mono";
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 48px;
+  letter-spacing: -2.14px;
+  color: #495567;
+  width: 445px;
+}
+
+.near__text {
+  color: #939caa;
+  max-width: 445px;
+  font-family: "Lexend Deca";
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 25px;
+  letter-spacing: 0px;
+  margin-bottom: 40px;
+}
+
+.near__link {
+  padding: 14px 39px;
+  border: 1px solid #fcb72b;
+  color: white;
+  text-decoration: none;
+  background-color: #fcb72b;
+  font-size: 15px;
+  font-family: "Space mono";
+  -webkit-box-shadow: 1px 1px 3px #a36e047a;
+          box-shadow: 1px 1px 3px #a36e047a;
+  display: inline-block;
+}
+
+.near__link:hover {
+  -webkit-transform: scale(1.03);
+          transform: scale(1.03);
+  -webkit-transition: all 0.3s ease-in-out;
+  transition: all 0.3s ease-in-out;
+  background-color: #ffffff00;
+  color: #fcb72b;
+}
+
+.near__pict {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .near {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    text-align: center;
+    margin: 0 auto;
+    gap: 0;
+  }
+  .near__left {
+    margin: 0 auto;
+  }
+  .near__bit {
+    margin-left: -500px;
+  }
+  .near__pic {
+    left: -350px;
+  }
+  .near__title {
+    text-align: center;
+    margin: 0 auto;
+    padding-top: 64px;
+  }
+  .near__text {
+    text-align: center;
+    margin: 0 auto;
+    padding-top: 40px;
+    margin-bottom: 40px;
+  }
+  .near__link {
+    text-align: center;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 576px) {
+  .near {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    text-align: center;
+    margin: 0 auto;
+    padding-top: 120px;
+  }
+  .near__bit {
+    display: none;
+  }
+  .near__title {
+    font-size: 32px;
+    text-align: center;
+    margin: 0 auto;
+    width: 311px;
+  }
+  .near__text {
+    font-size: 15px;
+    margin: 0 auto;
+    text-align: center;
+    max-width: 311px;
+    margin-bottom: 32px;
+  }
+  .near__pic {
+    margin-left: 40px;
+  }
+  .near__img {
+    display: none;
+  }
+  .near__pict {
+    display: block;
+  }
+  .near__link {
+    margin: 0 auto;
+  }
+}
+
+.payments {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  padding-top: 160px;
+  gap: 200px;
+  padding-left: 165px;
+}
+
+.payments__title {
+  color: #495567;
+  width: 445px;
+  font-family: "Space Mono";
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 48px;
+  letter-spacing: -2.14px;
+}
+
+.payments__text {
+  color: #939caa;
+  max-width: 445px;
+  font-family: "Lexend Deca";
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 25px;
+  letter-spacing: 0px;
+  padding-bottom: 40px;
+}
+
+.payments__link {
+  padding: 14px 39px;
+  border: 1px solid #fcb72b;
+  color: white;
+  text-decoration: none;
+  background-color: #fcb72b;
+  font-size: 15px;
+  font-family: "Space mono";
+  -webkit-box-shadow: 1px 1px 3px #a36e047a;
+          box-shadow: 1px 1px 3px #a36e047a;
+  display: inline-block;
+}
+
+.payments__link:hover {
+  -webkit-transform: scale(1.03);
+          transform: scale(1.03);
+  -webkit-transition: all 0.3s ease-in-out;
+  transition: all 0.3s ease-in-out;
+  background-color: #ffffff00;
+  color: #fcb72b;
+}
+
+.payments__right {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  position: relative;
+}
+
+.payments__pic {
+  position: absolute;
+  right: -380px;
+  top: 71px;
+}
+
+.payments__img {
+  width: 445px;
+  height: 445px;
+  border-radius: 50%;
+}
+
+.payments__box {
+  max-width: 445px;
+  width: 445px;
+  height: 445px;
+  background-color: #e5ecf4;
+  border-radius: 100%;
+  margin-right: -380px;
+  margin-left: 95px;
+}
+
+@media (max-width: 768px) {
+  .payments {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: reverse;
+        -ms-flex-direction: column-reverse;
+            flex-direction: column-reverse;
+    margin: 0 auto;
+    text-align: center;
+    padding-left: 0;
+    gap: 0;
+  }
+  .payments__title {
+    text-align: center;
+    margin: 0 auto;
+    padding-top: 42px;
+  }
+  .payments__text {
+    text-align: center;
+    margin: 0 auto;
+    max-width: 573px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+  }
+  .payments__link {
+    text-align: center;
+    margin: 0 auto;
+  }
+  .payments__right {
+    padding-left: 164px;
+  }
+}
+
+@media (max-width: 576px) {
+  .payments {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: reverse;
+        -ms-flex-direction: column-reverse;
+            flex-direction: column-reverse;
+    text-align: center;
+    margin: 0 auto;
+    padding-left: 0;
+    gap: 0;
+  }
+  .payments__title {
+    font-size: 32px;
+    width: 311px;
+    margin: 0 auto;
+  }
+  .payments__text {
+    max-width: 311px;
+    margin: 0 auto;
+  }
+  .payments__pic {
+    right: -545px;
+    top: -10px;
+  }
+  .payments__img {
+    width: 311px;
+    height: 311px;
+  }
+  .payments__right {
+    padding-left: 0;
+    margin: 0 auto;
+  }
+  .payments__box {
+    display: none;
+  }
+}
+
+.footer {
+  background-image: url(../../images/footer.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 100%;
+  padding-left: 165px;
+  padding-top: 102px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  gap: 336px;
+}
+
+.footer__subtitle {
+  color: #ffffff;
+  width: 415px;
+  font-family: "Space Mono";
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 48px;
+  letter-spacing: -2.14px;
+}
+
+.footer__right {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 18px;
+}
+
+.footer__img1 {
+  display: none;
+}
+
+.footer__pic1 {
+  display: none;
+}
+
+.container__section {
+  margin-top: 104px;
+}
+
+.footer__section {
+  background-color: #333a44;
+  width: 1440px;
+  height: 96px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  padding-left: 165px;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  gap: 578px;
+}
+
+.footer__sect {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 58px;
+}
+
+.footer__item {
+  list-style: none;
+}
+
+.footer__link {
+  text-decoration: none;
+  font-family: "Space Mono";
+  color: #939caa;
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.footer__link:hover {
+  color: #fcb72b;
+}
+
+.footer__list {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 32px;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+
+.footer__svg {
+  gap: 24px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+}
+
+.fa-brands {
+  color: #fcb72b;
+}
+
+.fa-brands:hover {
+  color: #E5ECF4;
+}
+
+@media (max-width: 768px) {
+  .footer {
+    background-image: url(../../images/mask.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100%;
+    gap: 0;
+    padding-left: 0;
+    padding-top: 62px;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    margin: 0 auto;
+    padding-bottom: 62px;
+  }
+  .footer__subtitle {
+    width: 457px;
+    text-align: center;
+    margin: 0 auto;
+    padding-bottom: 40px;
+  }
+  .footer__pic {
+    display: none;
+  }
+  .footer__img {
+    display: none;
+  }
+  .footer__pic1 {
+    display: block;
+  }
+  .footer__img1 {
+    display: block;
+  }
+  .footer__section {
+    padding-left: 39px;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    gap: 152px;
+  }
+}
+
+@media (max-width: 576px) {
+  .footer {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    margin: 0 auto;
+    padding-left: 0;
+    gap: 0;
+  }
+  .footer__subtitle {
+    font-size: 32px;
+    width: 311px;
+    text-align: center;
+    margin: 0 auto;
+  }
+  .footer__section {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    gap: 0;
+    margin-left: 0;
+    padding-left: 0;
+    width: 100%;
+    height: 438px;
+    margin: 0 auto;
+  }
+  .footer__sect {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    margin: 0 auto;
+    padding-left: 0;
+  }
+  .footer__list {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    padding-bottom: 85px;
+    margin: 0 auto;
+  }
+  .footer__logo {
+    padding-top: 41px;
+  }
+}
+/*# sourceMappingURL=main.css.map */

@@ -1,0 +1,140 @@
+
+.easy {
+  padding-top: 200px;
+  display: flex;
+  gap: 220px;
+  padding-left: 165px;
+
+  &__title {
+    font-family: "Space Mono";
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 48px;
+    letter-spacing: -2.14px;
+    width: 445px;
+    color: #495567;
+  }
+
+  &__text {
+    max-width: 445px;
+    font-family: "Lexend Deca";
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 25px;
+    letter-spacing: 0px;
+    color: #939caa;
+    margin-bottom: 40px;
+  }
+
+  &__link {
+    @include btnStyle;
+  }
+
+  &__link:hover {
+   @include hoverStyle;
+  }
+
+  &__right {
+    display: flex;
+    position: relative;
+    gap: 30px;
+  }
+
+  &__pic {
+    position: absolute;
+    bottom: 0;
+    left: -130px;
+  }
+
+  &__shar {
+    max-width: 445px;
+    width: 445px;
+    height: 445px;
+    background-color: #e5ecf4;
+    border-radius: 100%;
+    margin-right: -480px;
+    margin-left: 54px;
+  }
+}
+
+// easy tablet 768px
+
+@media (max-width: 768px) {
+  .easy {
+    flex-direction: column-reverse;
+    gap: 0px;
+    padding-left: 0px;
+    &__title {
+      text-align: center;
+      padding-left: 155px;
+    }
+
+    &__right {
+      margin-left: 165px;
+    }
+
+    &__link {
+      margin-left: 294px;
+    }
+
+    &__text {
+      max-width: 573px;
+      text-align: center;
+      padding-left: 97px;
+    }
+  }
+}
+
+// easy mobile 576px
+
+@media (max-width: 576px) {
+  .easy {
+    flex-direction: column-reverse;
+    padding-left: 0px;
+    text-align: center;
+    margin: 0 auto;
+    // padding-top: 120px;
+    padding-top: 0;
+
+    &__title {
+      width: 311px;
+      font-size: 32px;
+      text-align: center;
+      padding-left: 0;
+      margin: 0 auto;
+      padding-top: 56px;
+    }
+
+    &__text {
+      max-width: 311px;
+      text-align: center;
+      margin: 0 auto;
+      padding-left: 0;
+      padding-top: 32px;
+      padding-bottom: 32px;
+    }
+
+    &__shar {
+      display: none;
+    }
+
+    &__img {
+      width: 311px;
+      height: 311px;
+    }
+
+    &__right {
+      margin: 0 auto;
+    }
+
+    &__pic {
+      position: absolute;
+      bottom: 0;
+      left: -10px;
+    }
+
+    &__link {
+      margin: 0 auto;
+    }
+  }
+}

@@ -1,0 +1,18 @@
+@mixin btnStyle{
+    padding: 14px 39px;
+    border: 1px solid #fcb72b;
+    color: white;
+    text-decoration: none;
+    background-color: #fcb72b;
+    font-size: 15px;
+    font-family: "Space mono";
+    box-shadow: 1px 1px 3px #a36e047a;
+    display: inline-block;
+}
+
+@mixin hoverStyle{
+    transform: scale(1.03);
+    transition: all 0.3s ease-in-out;
+    background-color: #ffffff00;
+    color: #fcb72b;
+}

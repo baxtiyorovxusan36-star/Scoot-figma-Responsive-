@@ -1,0 +1,139 @@
+.payments {
+  display: flex;
+  padding-top: 160px;
+  gap: 200px;
+  padding-left: 165px;
+
+  &__title {
+    color: #495567;
+    width: 445px;
+    font-family: "Space Mono";
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 48px;
+    letter-spacing: -2.14px;
+  }
+
+  &__text {
+    color: #939caa;
+    max-width: 445px;
+    font-family: "Lexend Deca";
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 25px;
+    letter-spacing: 0px;
+    padding-bottom: 40px;
+  }
+
+  &__link {
+    @include btnStyle;
+  }
+
+  &__link:hover {
+    @include hoverStyle;
+  }
+
+  &__right {
+    display: flex;
+    position: relative;
+  }
+
+  &__pic {
+    position: absolute;
+    right: -380px;
+    top: 71px;
+  }
+
+  &__img {
+    width: 445px;
+    height: 445px;
+    border-radius: 50%;
+  }
+
+  &__box {
+    max-width: 445px;
+    width: 445px;
+    height: 445px;
+    background-color: #e5ecf4;
+    border-radius: 100%;
+    margin-right: -380px;
+    margin-left: 95px;
+  }
+}
+
+// payments tablet 768px
+
+@media (max-width: 768px) {
+  .payments {
+    flex-direction: column-reverse;
+    margin: 0 auto;
+    text-align: center;
+    padding-left: 0;
+    gap: 0;
+
+    &__title {
+      text-align: center;
+      margin: 0 auto;
+      padding-top: 42px;
+    }
+
+    &__text {
+      text-align: center;
+      margin: 0 auto;
+      max-width: 573px;
+      padding-top: 40px;
+      padding-bottom: 40px;
+    }
+
+    &__link {
+      text-align: center;
+      margin: 0 auto;
+    }
+
+    &__right {
+      padding-left: 164px;
+    }
+  }
+}
+
+// payments mobile 576px
+
+@media (max-width: 576px) {
+  .payments {
+    flex-direction: column-reverse;
+    text-align: center;
+    margin: 0 auto;
+    padding-left: 0;
+    gap: 0;
+
+    &__title {
+      font-size: 32px;
+      width: 311px;
+      margin: 0 auto;
+    }
+
+    &__text {
+      max-width: 311px;
+      margin: 0 auto;
+    }
+
+    &__pic {
+      right: -545px;
+      top: -10px;
+    }
+
+    &__img {
+      width: 311px;
+      height: 311px;
+    }
+
+    &__right {
+      padding-left: 0;
+      margin: 0 auto;
+    }
+
+    &__box {
+      display: none;
+    }
+  }
+}

@@ -1,0 +1,154 @@
+@import "../mixins/mixins";
+
+.hero {
+  background-image: url(../../images/hero.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  max-width: 1440px;
+  width: 100%;
+  height: 650px;
+  margin: 0 auto;
+
+  &__title {
+    font-family: "Space Mono";
+    font-weight: 700;
+    font-size: 56px;
+    line-height: 56px;
+    color: white;
+    letter-spacing: -2.5px;
+    padding-top: 153px;
+    padding-left: 165px;
+    width: 500px;
+  }
+
+  &__text {
+    max-width: 405px;
+    font-family: "Lexend Deca";
+    font-weight: 400;
+    font-size: 15px;
+    color: white;
+    padding-left: 53px;
+    line-height: 25px;
+    width: 100%;
+  }
+
+  &__link {
+    @include btnStyle;
+    margin-left: 255px;
+  }
+
+  &__link:hover {
+    @include hoverStyle
+  }
+
+  &__box {
+    display: flex;
+  }
+
+  &__center {
+    display: flex;
+  }
+
+  &__right {
+    padding-top: 57px;
+  }
+
+  &__pict {
+    display: none;
+  }
+}
+
+// hero tablet
+
+@media (max-width: 768px) {
+  .hero {
+    background-image: url(../../images/herotablet.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-align: center;
+    width: 768px;
+    height: 650px;
+
+    &__title {
+      font-family: "Space Mono";
+      font-weight: 700;
+      font-size: 56px;
+      line-height: 56px;
+      padding-left: 0px;
+      letter-spacing: -2.5px;
+      width: 573px;
+      margin: 0 auto;
+      padding-top: 137px;
+    }
+
+    &__text {
+      max-width: 573px;
+      width: 100%;
+      margin: 0 auto;
+      text-align: center;
+      padding-left: 0px;
+      margin-top: 20px;
+      margin-bottom: 40px;
+    }
+
+    &__img {
+      display: none;
+    }
+
+    &__center {
+      flex-direction: column;
+    }
+
+    &__link {
+      margin-left: 0px;
+    }
+
+    &__pic {
+      margin-left: -600px;
+      margin-top: -20px;
+    }
+  }
+}
+
+// hero mobile
+
+@media (max-width: 576px) {
+  .hero {
+    background-image: url(../../images/heromobile.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-align: center;
+    width: 375px;
+    width: 100%;
+    height: 650px;
+
+    &__title {
+      font-family: "Space Mono";
+      font-weight: 700;
+      font-size: 40px;
+      line-height: 40px;
+      letter-spacing: -1.79px;
+      text-align: center;
+      width: 311px;
+      padding-top: 113px;
+    }
+
+    &__text {
+      font-family: "Lexend Deca";
+      font-weight: 400;
+      font-size: 15px;
+      line-height: 25px;
+      letter-spacing: 0px;
+      text-align: center;
+      max-width: 311px;
+    }
+
+    &__pic {
+      margin-left: -525px;
+      margin-top: -40px;
+    }
+  }
+}
